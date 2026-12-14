@@ -1,0 +1,24 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+backend.hcl
+crash.log
+*.tfplan
+
+# Lambda ビルド成果物
+build/
+dist/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# OS / エディタ
+.DS_Store
+.vscode/
+.idea/
+.env

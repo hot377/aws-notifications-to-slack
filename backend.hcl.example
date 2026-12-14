@@ -1,0 +1,5 @@
+bucket       = "your-tfstate-bucket"
+key          = "aws-notifications-to-slack/terraform.tfstate"
+region       = "ap-northeast-1"
+encrypt      = true
+use_lockfile = true

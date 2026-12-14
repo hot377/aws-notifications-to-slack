@@ -1,0 +1,18 @@
+region = "ap-northeast-1"
+
+# 通知先 Slack チャネルの ID（C で始まる）。
+# Slack でチャネル名を右クリック → リンクをコピーした URL の末尾が ID。
+slack_channel_id = "C0123456789"
+
+# 第一報でメンションする Slack ユーザーのメンバー ID（U で始まる）。空文字ならメンションしない。
+# Slack で自分のプロフィール → 「︙」→「メンバー ID をコピー」で取得する。
+slack_mention_user_id = ""
+
+# コスト異常の即時アラートしきい値（USD）。小さくしすぎると通知が増える。
+cost_anomaly_threshold_usd = 10
+
+# 全リソースに付与する追加タグ
+tags = {
+  Env   = "dev"
+  Owner = "your-name"
+}

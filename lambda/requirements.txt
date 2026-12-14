@@ -1,0 +1,3 @@
+# Bedrock 経由で Claude を呼び出す Anthropic 公式 SDK
+# CI の apply 時に毎回ビルドされるため、再現性確保のためバージョンを固定する
+anthropic[bedrock]==0.116.0
